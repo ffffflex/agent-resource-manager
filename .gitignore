@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.sock
+*.har
+*.sqlite*
+*.p12
+*.pfx
+.agent-resource-manager/

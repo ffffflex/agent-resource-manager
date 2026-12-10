@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Resource Manager"
+  short_description: "Inventory and safely stop registered development processes"
+  default_prompt: "Use $agent-resource-manager to inventory local development resources and preview safe cleanup."
